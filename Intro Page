@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Intro Page</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+</header>
+
+<h2>Full Name: Lima Sufian-Kargbo</h2>
+<p>Program: BBIB</p>
+<p>Semester: 02</p>
+<p>ID: 905006476</p>
+
+<section>
+    <h3>Short Bio</h3>
+    <p>I laid back indivuial obsessed with self improvement.</p>
+</section>
+
+<section>
+    <h3>Why I Study Web Design</h3>
+    <p>I aim to create websites for my future businesses.</p>
+</section>
+
+<section>
+    <h3>Career Goals</h3>
+    <p>To inspire more Sierra Leoneons to take their health seriously.</p>
+</section>
+
+<footer>
+    <p>©️ Lima Sufian-Kargbo, BBIB, Semester 02, ID: 905006476, 2026</p>
+</footer>
+
+</body>
+</html>
